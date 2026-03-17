@@ -134,22 +134,6 @@ The solution ensures **fault tolerance, scalability, and real-time alerting**.
 
 ---
 
-## 🧪 Pruebas
-
-### 🔹 Test de HA
-
-- Stop a task → new task starts automatically
-
-### 🔹 Test de escalamiento
-
-- Generate load → tasks increase
-
-### 🔹 Test de notificación
-
-- Trigger alarm → email received
-
----
-
 ## 📊 Monitoreo
 
 - CloudWatch metrics
