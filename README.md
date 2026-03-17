@@ -170,5 +170,5 @@ The solution ensures **fault tolerance, scalability, and real-time alerting**.
 ## 👤 Autor
 
 **Jonas Carrillo Carballo**  
-Cloud / DevOps Engineer  
+Cloud Infrastructure & Security Engineer | AWS | SIEM | Virtualization 
 
